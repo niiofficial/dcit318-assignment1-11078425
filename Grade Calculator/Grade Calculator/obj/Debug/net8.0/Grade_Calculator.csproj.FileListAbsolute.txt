@@ -1,0 +1,15 @@
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\bin\Debug\net8.0\Grade_Calculator.exe
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\bin\Debug\net8.0\Grade_Calculator.deps.json
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\bin\Debug\net8.0\Grade_Calculator.runtimeconfig.json
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\bin\Debug\net8.0\Grade_Calculator.dll
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\bin\Debug\net8.0\Grade_Calculator.pdb
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade_Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade_Calculator.AssemblyInfoInputs.cache
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade_Calculator.AssemblyInfo.cs
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade_Calculator.sourcelink.json
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade_Calculator.dll
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\refint\Grade_Calculator.dll
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade_Calculator.pdb
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade_Calculator.genruntimeconfig.cache
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\ref\Grade_Calculator.dll

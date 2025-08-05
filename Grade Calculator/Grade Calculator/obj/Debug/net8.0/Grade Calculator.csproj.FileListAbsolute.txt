@@ -1,0 +1,5 @@
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade Calculator.AssemblyInfoInputs.cache
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade Calculator.AssemblyInfo.cs
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade Calculator.csproj.CoreCompileInputs.cache
+C:\Users\riche\OneDrive\Desktop\DCIT\318 Assignment 1\dcit318-assignment1-11078425\Grade Calculator\Grade Calculator\obj\Debug\net8.0\Grade Calculator.sourcelink.json
